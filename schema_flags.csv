@@ -1,0 +1,745 @@
+record_id,check,detail
+REC_01129,missing_field,Field 'source' is null or missing
+REC_02371,missing_field,Field 'text' is null or missing
+REC_02371,empty_text,text field is empty or whitespace only
+REC_01478,missing_field,Field 'text' is null or missing
+REC_01478,invalid_quality_score,"quality_score=6.0 not in {1,2,3,4,5}"
+REC_01478,empty_text,text field is empty or whitespace only
+REC_05063,empty_text,text field is empty or whitespace only
+REC_02754,missing_field,Field 'text' is null or missing
+REC_02754,empty_text,text field is empty or whitespace only
+REC_00240,missing_field,Field 'language' is null or missing
+REC_00240,invalid_language_code,language='nan' not in accepted set
+REC_03528,missing_field,Field 'source' is null or missing
+REC_04595,missing_field,Field 'source' is null or missing
+REC_01544,missing_field,Field 'text' is null or missing
+REC_01544,empty_text,text field is empty or whitespace only
+REC_03264,empty_text,text field is empty or whitespace only
+REC_03117,missing_field,Field 'category' is null or missing
+REC_03751,missing_field,Field 'source' is null or missing
+REC_03204,missing_field,Field 'language' is null or missing
+REC_03204,invalid_language_code,language='nan' not in accepted set
+REC_01719,missing_field,Field 'language' is null or missing
+REC_01719,invalid_language_code,language='nan' not in accepted set
+REC_04979,empty_text,text field is empty or whitespace only
+REC_03900,missing_field,Field 'text' is null or missing
+REC_03900,empty_text,text field is empty or whitespace only
+REC_01607,missing_field,Field 'source' is null or missing
+REC_01607,empty_text,text field is empty or whitespace only
+REC_03794,missing_field,Field 'category' is null or missing
+REC_02270,missing_field,Field 'source' is null or missing
+REC_01433,missing_field,Field 'quality_score' is null or missing
+REC_01433,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00241,missing_field,Field 'source' is null or missing
+REC_03347,missing_field,Field 'text' is null or missing
+REC_03347,empty_text,text field is empty or whitespace only
+REC_02165,missing_field,Field 'category' is null or missing
+REC_03766,missing_field,Field 'text' is null or missing
+REC_03766,empty_text,text field is empty or whitespace only
+REC_04310,missing_field,Field 'text' is null or missing
+REC_04310,empty_text,text field is empty or whitespace only
+REC_02965,missing_field,Field 'source' is null or missing
+REC_03616,missing_field,Field 'quality_score' is null or missing
+REC_03616,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01958,missing_field,Field 'text' is null or missing
+REC_01958,empty_text,text field is empty or whitespace only
+REC_02421,invalid_language_code,language='english' not in accepted set
+REC_01616,missing_field,Field 'text' is null or missing
+REC_01616,empty_text,text field is empty or whitespace only
+REC_03847,missing_field,Field 'category' is null or missing
+REC_04447,missing_field,Field 'text' is null or missing
+REC_04447,empty_text,text field is empty or whitespace only
+REC_02269,missing_field,Field 'text' is null or missing
+REC_02269,empty_text,text field is empty or whitespace only
+REC_00229,empty_text,text field is empty or whitespace only
+REC_01222,missing_field,Field 'text' is null or missing
+REC_01222,empty_text,text field is empty or whitespace only
+REC_04774,missing_field,Field 'language' is null or missing
+REC_04774,invalid_language_code,language='nan' not in accepted set
+REC_04052,missing_field,Field 'source' is null or missing
+REC_04720,missing_field,Field 'source' is null or missing
+REC_04605,missing_field,Field 'text' is null or missing
+REC_04605,empty_text,text field is empty or whitespace only
+REC_00473,missing_field,Field 'text' is null or missing
+REC_00473,empty_text,text field is empty or whitespace only
+REC_02958,missing_field,Field 'quality_score' is null or missing
+REC_02958,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_02210,missing_field,Field 'quality_score' is null or missing
+REC_02210,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_02575,empty_text,text field is empty or whitespace only
+REC_01484,missing_field,Field 'text' is null or missing
+REC_01484,empty_text,text field is empty or whitespace only
+REC_04882,missing_field,Field 'text' is null or missing
+REC_04882,empty_text,text field is empty or whitespace only
+REC_00531,missing_field,Field 'text' is null or missing
+REC_00531,empty_text,text field is empty or whitespace only
+REC_02084,missing_field,Field 'text' is null or missing
+REC_02084,empty_text,text field is empty or whitespace only
+REC_00419,missing_field,Field 'category' is null or missing
+REC_00587,invalid_language_code,language='eng' not in accepted set
+REC_01540,missing_field,Field 'quality_score' is null or missing
+REC_01540,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01873,missing_field,Field 'text' is null or missing
+REC_01873,empty_text,text field is empty or whitespace only
+REC_01861,missing_field,Field 'text' is null or missing
+REC_01861,empty_text,text field is empty or whitespace only
+REC_03207,missing_field,Field 'source' is null or missing
+REC_01963,empty_text,text field is empty or whitespace only
+REC_01221,missing_field,Field 'text' is null or missing
+REC_01221,empty_text,text field is empty or whitespace only
+REC_01455,missing_field,Field 'text' is null or missing
+REC_01455,empty_text,text field is empty or whitespace only
+REC_00351,invalid_quality_score,"quality_score=6.0 not in {1,2,3,4,5}"
+REC_02370,empty_text,text field is empty or whitespace only
+REC_00204,missing_field,Field 'language' is null or missing
+REC_00204,invalid_language_code,language='nan' not in accepted set
+REC_04155,missing_field,Field 'language' is null or missing
+REC_04155,invalid_language_code,language='nan' not in accepted set
+REC_03956,missing_field,Field 'language' is null or missing
+REC_03956,invalid_language_code,language='nan' not in accepted set
+REC_00528,empty_text,text field is empty or whitespace only
+REC_03397,missing_field,Field 'text' is null or missing
+REC_03397,empty_text,text field is empty or whitespace only
+REC_04212,missing_field,Field 'quality_score' is null or missing
+REC_04212,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00323,missing_field,Field 'quality_score' is null or missing
+REC_00323,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_04274,missing_field,Field 'text' is null or missing
+REC_04274,empty_text,text field is empty or whitespace only
+REC_02300,missing_field,Field 'category' is null or missing
+REC_00658,missing_field,Field 'language' is null or missing
+REC_00658,invalid_language_code,language='nan' not in accepted set
+REC_01264,missing_field,Field 'language' is null or missing
+REC_01264,invalid_language_code,language='nan' not in accepted set
+REC_00103,empty_text,text field is empty or whitespace only
+REC_03985,empty_text,text field is empty or whitespace only
+REC_03432,missing_field,Field 'language' is null or missing
+REC_03432,invalid_language_code,language='nan' not in accepted set
+REC_04847,empty_text,text field is empty or whitespace only
+REC_01087,missing_field,Field 'source' is null or missing
+REC_00849,missing_field,Field 'text' is null or missing
+REC_00849,empty_text,text field is empty or whitespace only
+REC_01505,missing_field,Field 'source' is null or missing
+REC_00382,invalid_language_code,language='fr-CA' not in accepted set
+REC_04785,empty_text,text field is empty or whitespace only
+REC_04943,empty_text,text field is empty or whitespace only
+REC_05083,missing_field,Field 'quality_score' is null or missing
+REC_05083,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_02146,missing_field,Field 'text' is null or missing
+REC_02146,empty_text,text field is empty or whitespace only
+REC_02671,invalid_language_code,language='eng' not in accepted set
+REC_00645,missing_field,Field 'text' is null or missing
+REC_00645,empty_text,text field is empty or whitespace only
+REC_01965,empty_text,text field is empty or whitespace only
+REC_03873,missing_field,Field 'quality_score' is null or missing
+REC_03873,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00121,missing_field,Field 'text' is null or missing
+REC_00121,empty_text,text field is empty or whitespace only
+REC_02701,missing_field,Field 'language' is null or missing
+REC_02701,invalid_language_code,language='nan' not in accepted set
+REC_01076,empty_text,text field is empty or whitespace only
+REC_03455,missing_field,Field 'source' is null or missing
+REC_02859,missing_field,Field 'text' is null or missing
+REC_02859,empty_text,text field is empty or whitespace only
+REC_03802,missing_field,Field 'text' is null or missing
+REC_03802,empty_text,text field is empty or whitespace only
+REC_01141,missing_field,Field 'category' is null or missing
+REC_00296,missing_field,Field 'text' is null or missing
+REC_00296,empty_text,text field is empty or whitespace only
+REC_00860,empty_text,text field is empty or whitespace only
+REC_03120,missing_field,Field 'category' is null or missing
+REC_03120,invalid_language_code,language='fr-CA' not in accepted set
+REC_00379,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_04368,invalid_quality_score,"quality_score=6.0 not in {1,2,3,4,5}"
+REC_04386,empty_text,text field is empty or whitespace only
+REC_04039,missing_field,Field 'category' is null or missing
+REC_01860,empty_text,text field is empty or whitespace only
+REC_02888,missing_field,Field 'text' is null or missing
+REC_02888,empty_text,text field is empty or whitespace only
+REC_02810,missing_field,Field 'text' is null or missing
+REC_02810,empty_text,text field is empty or whitespace only
+REC_03209,missing_field,Field 'language' is null or missing
+REC_03209,invalid_language_code,language='nan' not in accepted set
+REC_01676,empty_text,text field is empty or whitespace only
+REC_02805,missing_field,Field 'text' is null or missing
+REC_02805,empty_text,text field is empty or whitespace only
+REC_04395,missing_field,Field 'category' is null or missing
+REC_04335,invalid_quality_score,"quality_score=6.0 not in {1,2,3,4,5}"
+REC_04598,missing_field,Field 'language' is null or missing
+REC_04598,invalid_language_code,language='nan' not in accepted set
+REC_01401,missing_field,Field 'quality_score' is null or missing
+REC_01401,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_03248,missing_field,Field 'source' is null or missing
+REC_04915,empty_text,text field is empty or whitespace only
+REC_00938,empty_text,text field is empty or whitespace only
+REC_02933,missing_field,Field 'quality_score' is null or missing
+REC_02933,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01188,empty_text,text field is empty or whitespace only
+REC_00189,missing_field,Field 'text' is null or missing
+REC_00189,empty_text,text field is empty or whitespace only
+REC_00112,missing_field,Field 'quality_score' is null or missing
+REC_00112,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00709,missing_field,Field 'text' is null or missing
+REC_00709,empty_text,text field is empty or whitespace only
+REC_00315,missing_field,Field 'language' is null or missing
+REC_00315,invalid_language_code,language='nan' not in accepted set
+REC_00495,empty_text,text field is empty or whitespace only
+REC_00315,missing_field,Field 'language' is null or missing
+REC_00315,invalid_language_code,language='nan' not in accepted set
+REC_01271,missing_field,Field 'text' is null or missing
+REC_01271,empty_text,text field is empty or whitespace only
+REC_ND_0034,empty_text,text field is empty or whitespace only
+REC_04064,missing_field,Field 'text' is null or missing
+REC_04064,empty_text,text field is empty or whitespace only
+REC_04241,missing_field,Field 'text' is null or missing
+REC_04241,empty_text,text field is empty or whitespace only
+REC_01163,missing_field,Field 'quality_score' is null or missing
+REC_01163,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_02120,missing_field,Field 'text' is null or missing
+REC_02120,empty_text,text field is empty or whitespace only
+REC_04651,empty_text,text field is empty or whitespace only
+REC_04596,missing_field,Field 'text' is null or missing
+REC_04596,empty_text,text field is empty or whitespace only
+REC_01007,missing_field,Field 'text' is null or missing
+REC_01007,empty_text,text field is empty or whitespace only
+REC_04437,missing_field,Field 'text' is null or missing
+REC_04437,empty_text,text field is empty or whitespace only
+REC_01223,missing_field,Field 'quality_score' is null or missing
+REC_01223,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_03470,missing_field,Field 'source' is null or missing
+REC_03470,empty_text,text field is empty or whitespace only
+REC_01790,invalid_language_code,language='ENG' not in accepted set
+REC_00195,missing_field,Field 'language' is null or missing
+REC_00195,invalid_language_code,language='nan' not in accepted set
+REC_02903,missing_field,Field 'language' is null or missing
+REC_02903,invalid_language_code,language='nan' not in accepted set
+REC_01158,missing_field,Field 'language' is null or missing
+REC_01158,invalid_language_code,language='nan' not in accepted set
+REC_02474,invalid_language_code,language='eng' not in accepted set
+REC_02527,missing_field,Field 'language' is null or missing
+REC_02527,invalid_language_code,language='nan' not in accepted set
+REC_04836,missing_field,Field 'source' is null or missing
+REC_02095,missing_field,Field 'language' is null or missing
+REC_02095,invalid_language_code,language='nan' not in accepted set
+REC_01579,missing_field,Field 'text' is null or missing
+REC_01579,empty_text,text field is empty or whitespace only
+REC_03826,missing_field,Field 'text' is null or missing
+REC_03826,empty_text,text field is empty or whitespace only
+REC_01483,missing_field,Field 'category' is null or missing
+REC_04435,empty_text,text field is empty or whitespace only
+REC_04831,missing_field,Field 'quality_score' is null or missing
+REC_04831,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01834,missing_field,Field 'category' is null or missing
+REC_ND_0027,empty_text,text field is empty or whitespace only
+REC_00691,missing_field,Field 'text' is null or missing
+REC_00691,empty_text,text field is empty or whitespace only
+REC_01615,missing_field,Field 'category' is null or missing
+REC_01655,empty_text,text field is empty or whitespace only
+REC_01229,missing_field,Field 'category' is null or missing
+REC_00260,missing_field,Field 'category' is null or missing
+REC_00053,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_02641,missing_field,Field 'text' is null or missing
+REC_02641,empty_text,text field is empty or whitespace only
+REC_02830,missing_field,Field 'quality_score' is null or missing
+REC_02830,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01047,missing_field,Field 'text' is null or missing
+REC_01047,empty_text,text field is empty or whitespace only
+REC_02457,missing_field,Field 'source' is null or missing
+REC_01427,invalid_language_code,language='English' not in accepted set
+REC_03661,missing_field,Field 'source' is null or missing
+REC_02365,invalid_language_code,language='eng' not in accepted set
+REC_03182,empty_text,text field is empty or whitespace only
+REC_02706,missing_field,Field 'category' is null or missing
+REC_04970,invalid_quality_score,"quality_score=-1.0 not in {1,2,3,4,5}"
+REC_03859,missing_field,Field 'category' is null or missing
+REC_00287,missing_field,Field 'text' is null or missing
+REC_00287,empty_text,text field is empty or whitespace only
+REC_02917,missing_field,Field 'quality_score' is null or missing
+REC_02917,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_02154,missing_field,Field 'text' is null or missing
+REC_02154,empty_text,text field is empty or whitespace only
+REC_01611,missing_field,Field 'text' is null or missing
+REC_01611,empty_text,text field is empty or whitespace only
+REC_02500,missing_field,Field 'text' is null or missing
+REC_02500,empty_text,text field is empty or whitespace only
+REC_01023,missing_field,Field 'category' is null or missing
+REC_02504,missing_field,Field 'text' is null or missing
+REC_02504,empty_text,text field is empty or whitespace only
+REC_03626,missing_field,Field 'text' is null or missing
+REC_03626,empty_text,text field is empty or whitespace only
+REC_02464,missing_field,Field 'quality_score' is null or missing
+REC_02464,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_03150,missing_field,Field 'language' is null or missing
+REC_03150,invalid_language_code,language='nan' not in accepted set
+REC_03154,missing_field,Field 'source' is null or missing
+REC_01115,missing_field,Field 'text' is null or missing
+REC_01115,empty_text,text field is empty or whitespace only
+REC_02255,missing_field,Field 'quality_score' is null or missing
+REC_02255,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01874,missing_field,Field 'source' is null or missing
+REC_02900,missing_field,Field 'category' is null or missing
+REC_02894,missing_field,Field 'source' is null or missing
+REC_03134,missing_field,Field 'text' is null or missing
+REC_03134,empty_text,text field is empty or whitespace only
+REC_01304,missing_field,Field 'quality_score' is null or missing
+REC_01304,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01628,missing_field,Field 'language' is null or missing
+REC_01628,invalid_language_code,language='nan' not in accepted set
+REC_01521,invalid_language_code,language='English' not in accepted set
+REC_02837,missing_field,Field 'text' is null or missing
+REC_02837,empty_text,text field is empty or whitespace only
+REC_01513,missing_field,Field 'text' is null or missing
+REC_01513,empty_text,text field is empty or whitespace only
+REC_01189,missing_field,Field 'text' is null or missing
+REC_01189,empty_text,text field is empty or whitespace only
+REC_03782,missing_field,Field 'text' is null or missing
+REC_03782,empty_text,text field is empty or whitespace only
+REC_00109,missing_field,Field 'text' is null or missing
+REC_00109,empty_text,text field is empty or whitespace only
+REC_05027,empty_text,text field is empty or whitespace only
+REC_05002,empty_text,text field is empty or whitespace only
+REC_00007,invalid_language_code,language='eng' not in accepted set
+REC_04902,missing_field,Field 'text' is null or missing
+REC_04902,empty_text,text field is empty or whitespace only
+REC_02555,missing_field,Field 'text' is null or missing
+REC_02555,empty_text,text field is empty or whitespace only
+REC_00574,missing_field,Field 'quality_score' is null or missing
+REC_00574,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_03899,missing_field,Field 'text' is null or missing
+REC_03899,empty_text,text field is empty or whitespace only
+REC_03830,missing_field,Field 'quality_score' is null or missing
+REC_03830,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01367,missing_field,Field 'quality_score' is null or missing
+REC_01367,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01367,empty_text,text field is empty or whitespace only
+REC_00817,invalid_quality_score,"quality_score=6.0 not in {1,2,3,4,5}"
+REC_02992,invalid_quality_score,"quality_score=6.0 not in {1,2,3,4,5}"
+REC_01160,missing_field,Field 'text' is null or missing
+REC_01160,empty_text,text field is empty or whitespace only
+REC_02211,missing_field,Field 'text' is null or missing
+REC_02211,empty_text,text field is empty or whitespace only
+REC_01516,missing_field,Field 'category' is null or missing
+REC_04684,missing_field,Field 'language' is null or missing
+REC_04684,invalid_language_code,language='nan' not in accepted set
+REC_04684,empty_text,text field is empty or whitespace only
+REC_02074,missing_field,Field 'quality_score' is null or missing
+REC_02074,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00343,missing_field,Field 'quality_score' is null or missing
+REC_00343,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00068,missing_field,Field 'quality_score' is null or missing
+REC_00068,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_03286,missing_field,Field 'quality_score' is null or missing
+REC_03286,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01905,missing_field,Field 'source' is null or missing
+REC_03412,missing_field,Field 'language' is null or missing
+REC_03412,invalid_language_code,language='nan' not in accepted set
+REC_01378,missing_field,Field 'text' is null or missing
+REC_01378,empty_text,text field is empty or whitespace only
+REC_03409,invalid_language_code,language='fr-CA' not in accepted set
+REC_02978,missing_field,Field 'category' is null or missing
+REC_01603,missing_field,Field 'language' is null or missing
+REC_01603,invalid_language_code,language='nan' not in accepted set
+REC_00156,empty_text,text field is empty or whitespace only
+REC_02296,missing_field,Field 'text' is null or missing
+REC_02296,empty_text,text field is empty or whitespace only
+REC_00931,empty_text,text field is empty or whitespace only
+REC_02120,missing_field,Field 'text' is null or missing
+REC_02120,empty_text,text field is empty or whitespace only
+REC_04049,invalid_language_code,language='english' not in accepted set
+REC_00269,missing_field,Field 'text' is null or missing
+REC_00269,empty_text,text field is empty or whitespace only
+REC_01782,invalid_language_code,language='fr-CA' not in accepted set
+REC_00905,invalid_language_code,language='fr-CA' not in accepted set
+REC_03605,missing_field,Field 'text' is null or missing
+REC_03605,empty_text,text field is empty or whitespace only
+REC_01012,missing_field,Field 'language' is null or missing
+REC_01012,invalid_language_code,language='nan' not in accepted set
+REC_02785,missing_field,Field 'quality_score' is null or missing
+REC_02785,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_04297,missing_field,Field 'language' is null or missing
+REC_04297,invalid_language_code,language='nan' not in accepted set
+REC_01728,missing_field,Field 'text' is null or missing
+REC_01728,empty_text,text field is empty or whitespace only
+REC_00611,missing_field,Field 'text' is null or missing
+REC_00611,empty_text,text field is empty or whitespace only
+REC_03476,invalid_language_code,language='ENG' not in accepted set
+REC_02615,missing_field,Field 'quality_score' is null or missing
+REC_02615,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01518,missing_field,Field 'text' is null or missing
+REC_01518,empty_text,text field is empty or whitespace only
+REC_02209,missing_field,Field 'quality_score' is null or missing
+REC_02209,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_02814,missing_field,Field 'text' is null or missing
+REC_02814,empty_text,text field is empty or whitespace only
+REC_03024,missing_field,Field 'text' is null or missing
+REC_03024,empty_text,text field is empty or whitespace only
+REC_02362,missing_field,Field 'category' is null or missing
+REC_01975,empty_text,text field is empty or whitespace only
+REC_00163,missing_field,Field 'language' is null or missing
+REC_00163,invalid_language_code,language='nan' not in accepted set
+REC_01862,missing_field,Field 'text' is null or missing
+REC_01862,empty_text,text field is empty or whitespace only
+REC_04042,missing_field,Field 'source' is null or missing
+REC_00547,empty_text,text field is empty or whitespace only
+REC_02029,missing_field,Field 'text' is null or missing
+REC_02029,empty_text,text field is empty or whitespace only
+REC_01776,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_01374,empty_text,text field is empty or whitespace only
+REC_04581,missing_field,Field 'quality_score' is null or missing
+REC_04581,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01141,missing_field,Field 'category' is null or missing
+REC_04359,missing_field,Field 'category' is null or missing
+REC_ND_0023,missing_field,Field 'category' is null or missing
+REC_02521,empty_text,text field is empty or whitespace only
+REC_03775,missing_field,Field 'category' is null or missing
+REC_00235,missing_field,Field 'language' is null or missing
+REC_00235,invalid_language_code,language='nan' not in accepted set
+REC_02251,missing_field,Field 'source' is null or missing
+REC_00663,invalid_quality_score,"quality_score=-1.0 not in {1,2,3,4,5}"
+REC_04944,missing_field,Field 'category' is null or missing
+REC_03516,missing_field,Field 'text' is null or missing
+REC_03516,empty_text,text field is empty or whitespace only
+REC_03949,missing_field,Field 'text' is null or missing
+REC_03949,empty_text,text field is empty or whitespace only
+REC_00523,missing_field,Field 'source' is null or missing
+REC_03849,missing_field,Field 'text' is null or missing
+REC_03849,empty_text,text field is empty or whitespace only
+REC_00232,empty_text,text field is empty or whitespace only
+REC_00148,missing_field,Field 'quality_score' is null or missing
+REC_00148,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_03124,invalid_language_code,language='ENG' not in accepted set
+REC_00408,missing_field,Field 'text' is null or missing
+REC_00408,empty_text,text field is empty or whitespace only
+REC_03553,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_04024,missing_field,Field 'text' is null or missing
+REC_04024,empty_text,text field is empty or whitespace only
+REC_02280,empty_text,text field is empty or whitespace only
+REC_04360,missing_field,Field 'language' is null or missing
+REC_04360,invalid_language_code,language='nan' not in accepted set
+REC_04954,missing_field,Field 'category' is null or missing
+REC_03759,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_02823,empty_text,text field is empty or whitespace only
+REC_04027,missing_field,Field 'source' is null or missing
+REC_04084,missing_field,Field 'text' is null or missing
+REC_04084,empty_text,text field is empty or whitespace only
+REC_02356,missing_field,Field 'text' is null or missing
+REC_02356,empty_text,text field is empty or whitespace only
+REC_02443,invalid_language_code,language='english' not in accepted set
+REC_00901,missing_field,Field 'quality_score' is null or missing
+REC_00901,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_02877,missing_field,Field 'text' is null or missing
+REC_02877,empty_text,text field is empty or whitespace only
+REC_02875,missing_field,Field 'category' is null or missing
+REC_01509,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_03011,missing_field,Field 'language' is null or missing
+REC_03011,invalid_language_code,language='nan' not in accepted set
+REC_03011,empty_text,text field is empty or whitespace only
+REC_03883,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_04998,missing_field,Field 'text' is null or missing
+REC_04998,empty_text,text field is empty or whitespace only
+REC_01980,missing_field,Field 'text' is null or missing
+REC_01980,empty_text,text field is empty or whitespace only
+REC_04989,missing_field,Field 'category' is null or missing
+REC_01812,empty_text,text field is empty or whitespace only
+REC_03464,empty_text,text field is empty or whitespace only
+REC_00594,missing_field,Field 'language' is null or missing
+REC_00594,invalid_language_code,language='nan' not in accepted set
+REC_00262,missing_field,Field 'source' is null or missing
+REC_00262,empty_text,text field is empty or whitespace only
+REC_04051,empty_text,text field is empty or whitespace only
+REC_01867,empty_text,text field is empty or whitespace only
+REC_04284,missing_field,Field 'category' is null or missing
+REC_04656,empty_text,text field is empty or whitespace only
+REC_02501,empty_text,text field is empty or whitespace only
+REC_02662,missing_field,Field 'text' is null or missing
+REC_02662,empty_text,text field is empty or whitespace only
+REC_02824,missing_field,Field 'text' is null or missing
+REC_02824,empty_text,text field is empty or whitespace only
+REC_00073,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_02579,missing_field,Field 'category' is null or missing
+REC_04161,missing_field,Field 'text' is null or missing
+REC_04161,empty_text,text field is empty or whitespace only
+REC_00036,missing_field,Field 'quality_score' is null or missing
+REC_00036,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_05098,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_02990,missing_field,Field 'source' is null or missing
+REC_04094,empty_text,text field is empty or whitespace only
+REC_01625,missing_field,Field 'quality_score' is null or missing
+REC_01625,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00494,missing_field,Field 'text' is null or missing
+REC_00494,empty_text,text field is empty or whitespace only
+REC_01328,missing_field,Field 'category' is null or missing
+REC_01678,invalid_language_code,language='eng' not in accepted set
+REC_01311,missing_field,Field 'language' is null or missing
+REC_01311,invalid_language_code,language='nan' not in accepted set
+REC_04482,missing_field,Field 'text' is null or missing
+REC_04482,empty_text,text field is empty or whitespace only
+REC_01988,missing_field,Field 'text' is null or missing
+REC_01988,empty_text,text field is empty or whitespace only
+REC_04518,missing_field,Field 'language' is null or missing
+REC_04518,invalid_language_code,language='nan' not in accepted set
+REC_03290,missing_field,Field 'source' is null or missing
+REC_03290,empty_text,text field is empty or whitespace only
+REC_00129,missing_field,Field 'source' is null or missing
+REC_02432,invalid_language_code,language='fr-CA' not in accepted set
+REC_04498,missing_field,Field 'source' is null or missing
+REC_01707,missing_field,Field 'language' is null or missing
+REC_01707,invalid_language_code,language='nan' not in accepted set
+REC_01802,missing_field,Field 'text' is null or missing
+REC_01802,empty_text,text field is empty or whitespace only
+REC_00460,missing_field,Field 'text' is null or missing
+REC_00460,empty_text,text field is empty or whitespace only
+REC_02041,empty_text,text field is empty or whitespace only
+REC_00838,invalid_language_code,language='fr-CA' not in accepted set
+REC_03053,missing_field,Field 'language' is null or missing
+REC_03053,invalid_language_code,language='nan' not in accepted set
+REC_00375,missing_field,Field 'category' is null or missing
+REC_02382,missing_field,Field 'source' is null or missing
+REC_04366,missing_field,Field 'text' is null or missing
+REC_04366,empty_text,text field is empty or whitespace only
+REC_01442,invalid_language_code,language='eng' not in accepted set
+REC_04054,missing_field,Field 'source' is null or missing
+REC_01978,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_01749,empty_text,text field is empty or whitespace only
+REC_00903,invalid_quality_score,"quality_score=-1.0 not in {1,2,3,4,5}"
+REC_04896,missing_field,Field 'source' is null or missing
+REC_ND_0036,missing_field,Field 'quality_score' is null or missing
+REC_ND_0036,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00312,empty_text,text field is empty or whitespace only
+REC_00662,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_03612,missing_field,Field 'source' is null or missing
+REC_03026,missing_field,Field 'category' is null or missing
+REC_02431,missing_field,Field 'quality_score' is null or missing
+REC_02431,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_04025,missing_field,Field 'quality_score' is null or missing
+REC_04025,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_05038,missing_field,Field 'text' is null or missing
+REC_05038,empty_text,text field is empty or whitespace only
+REC_03042,invalid_quality_score,"quality_score=0.0 not in {1,2,3,4,5}"
+REC_02170,invalid_quality_score,"quality_score=0.0 not in {1,2,3,4,5}"
+REC_02919,missing_field,Field 'text' is null or missing
+REC_02919,empty_text,text field is empty or whitespace only
+REC_03175,missing_field,Field 'source' is null or missing
+REC_02637,missing_field,Field 'text' is null or missing
+REC_02637,empty_text,text field is empty or whitespace only
+REC_01769,missing_field,Field 'text' is null or missing
+REC_01769,empty_text,text field is empty or whitespace only
+REC_00936,missing_field,Field 'language' is null or missing
+REC_00936,invalid_quality_score,"quality_score=6.0 not in {1,2,3,4,5}"
+REC_00936,invalid_language_code,language='nan' not in accepted set
+REC_01416,missing_field,Field 'source' is null or missing
+REC_01568,empty_text,text field is empty or whitespace only
+REC_04865,empty_text,text field is empty or whitespace only
+REC_04749,empty_text,text field is empty or whitespace only
+REC_02254,empty_text,text field is empty or whitespace only
+REC_02435,invalid_language_code,language='English' not in accepted set
+REC_00520,missing_field,Field 'category' is null or missing
+REC_03950,invalid_quality_score,"quality_score=-1.0 not in {1,2,3,4,5}"
+REC_05010,missing_field,Field 'text' is null or missing
+REC_05010,empty_text,text field is empty or whitespace only
+REC_00793,invalid_language_code,language='eng' not in accepted set
+REC_01411,missing_field,Field 'text' is null or missing
+REC_01411,empty_text,text field is empty or whitespace only
+REC_00021,empty_text,text field is empty or whitespace only
+REC_02127,missing_field,Field 'category' is null or missing
+REC_02127,invalid_quality_score,"quality_score=-1.0 not in {1,2,3,4,5}"
+REC_00474,missing_field,Field 'text' is null or missing
+REC_00474,empty_text,text field is empty or whitespace only
+REC_02964,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_03797,missing_field,Field 'text' is null or missing
+REC_03797,empty_text,text field is empty or whitespace only
+REC_04667,missing_field,Field 'text' is null or missing
+REC_04667,empty_text,text field is empty or whitespace only
+REC_01549,missing_field,Field 'source' is null or missing
+REC_02130,empty_text,text field is empty or whitespace only
+REC_02470,missing_field,Field 'text' is null or missing
+REC_02470,empty_text,text field is empty or whitespace only
+REC_02864,missing_field,Field 'text' is null or missing
+REC_02864,empty_text,text field is empty or whitespace only
+REC_02384,missing_field,Field 'quality_score' is null or missing
+REC_02384,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01138,missing_field,Field 'category' is null or missing
+REC_00038,missing_field,Field 'text' is null or missing
+REC_00038,empty_text,text field is empty or whitespace only
+REC_00040,missing_field,Field 'quality_score' is null or missing
+REC_00040,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_02554,missing_field,Field 'language' is null or missing
+REC_02554,invalid_language_code,language='nan' not in accepted set
+REC_01608,missing_field,Field 'category' is null or missing
+REC_00772,missing_field,Field 'language' is null or missing
+REC_00772,invalid_language_code,language='nan' not in accepted set
+REC_03742,invalid_quality_score,"quality_score=0.0 not in {1,2,3,4,5}"
+REC_01166,missing_field,Field 'language' is null or missing
+REC_01166,invalid_language_code,language='nan' not in accepted set
+REC_02853,empty_text,text field is empty or whitespace only
+REC_02919,missing_field,Field 'text' is null or missing
+REC_02919,empty_text,text field is empty or whitespace only
+REC_00137,missing_field,Field 'quality_score' is null or missing
+REC_00137,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_04598,missing_field,Field 'language' is null or missing
+REC_04598,invalid_language_code,language='nan' not in accepted set
+REC_01988,missing_field,Field 'text' is null or missing
+REC_01988,empty_text,text field is empty or whitespace only
+REC_03664,missing_field,Field 'quality_score' is null or missing
+REC_03664,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_04388,missing_field,Field 'source' is null or missing
+REC_04564,missing_field,Field 'quality_score' is null or missing
+REC_04564,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_04601,missing_field,Field 'category' is null or missing
+REC_03954,empty_text,text field is empty or whitespace only
+REC_04922,missing_field,Field 'source' is null or missing
+REC_00915,missing_field,Field 'language' is null or missing
+REC_00915,invalid_language_code,language='nan' not in accepted set
+REC_04378,missing_field,Field 'text' is null or missing
+REC_04378,empty_text,text field is empty or whitespace only
+REC_00328,missing_field,Field 'text' is null or missing
+REC_00328,empty_text,text field is empty or whitespace only
+REC_04981,empty_text,text field is empty or whitespace only
+REC_00833,missing_field,Field 'text' is null or missing
+REC_00833,empty_text,text field is empty or whitespace only
+REC_04151,missing_field,Field 'quality_score' is null or missing
+REC_04151,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_05070,missing_field,Field 'text' is null or missing
+REC_05070,empty_text,text field is empty or whitespace only
+REC_02333,missing_field,Field 'text' is null or missing
+REC_02333,empty_text,text field is empty or whitespace only
+REC_02080,missing_field,Field 'text' is null or missing
+REC_02080,empty_text,text field is empty or whitespace only
+REC_04306,missing_field,Field 'language' is null or missing
+REC_04306,invalid_language_code,language='nan' not in accepted set
+REC_02204,invalid_quality_score,"quality_score=0.0 not in {1,2,3,4,5}"
+REC_04786,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_00202,missing_field,Field 'text' is null or missing
+REC_00202,empty_text,text field is empty or whitespace only
+REC_02709,missing_field,Field 'source' is null or missing
+REC_01793,missing_field,Field 'language' is null or missing
+REC_01793,invalid_language_code,language='nan' not in accepted set
+REC_04606,missing_field,Field 'text' is null or missing
+REC_04606,empty_text,text field is empty or whitespace only
+REC_03229,missing_field,Field 'text' is null or missing
+REC_03229,empty_text,text field is empty or whitespace only
+REC_03069,invalid_language_code,language='fr-CA' not in accepted set
+REC_02598,missing_field,Field 'text' is null or missing
+REC_02598,empty_text,text field is empty or whitespace only
+REC_02205,missing_field,Field 'source' is null or missing
+REC_00420,missing_field,Field 'text' is null or missing
+REC_00420,empty_text,text field is empty or whitespace only
+REC_02627,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_01998,missing_field,Field 'category' is null or missing
+REC_02193,missing_field,Field 'language' is null or missing
+REC_02193,invalid_language_code,language='nan' not in accepted set
+REC_02561,missing_field,Field 'text' is null or missing
+REC_02561,empty_text,text field is empty or whitespace only
+REC_01909,missing_field,Field 'language' is null or missing
+REC_01909,invalid_language_code,language='nan' not in accepted set
+REC_02959,missing_field,Field 'category' is null or missing
+REC_ND_0012,missing_field,Field 'category' is null or missing
+REC_03745,invalid_language_code,language='fr-CA' not in accepted set
+REC_04607,missing_field,Field 'text' is null or missing
+REC_04607,empty_text,text field is empty or whitespace only
+REC_02763,missing_field,Field 'quality_score' is null or missing
+REC_02763,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00646,empty_text,text field is empty or whitespace only
+REC_03515,missing_field,Field 'text' is null or missing
+REC_03515,empty_text,text field is empty or whitespace only
+REC_02879,missing_field,Field 'text' is null or missing
+REC_02879,empty_text,text field is empty or whitespace only
+REC_02297,missing_field,Field 'category' is null or missing
+REC_01969,missing_field,Field 'category' is null or missing
+REC_03118,empty_text,text field is empty or whitespace only
+REC_00761,missing_field,Field 'language' is null or missing
+REC_00761,invalid_language_code,language='nan' not in accepted set
+REC_01359,invalid_language_code,language='English' not in accepted set
+REC_02001,missing_field,Field 'text' is null or missing
+REC_02001,empty_text,text field is empty or whitespace only
+REC_01146,invalid_language_code,language='english' not in accepted set
+REC_00358,missing_field,Field 'category' is null or missing
+REC_01354,missing_field,Field 'source' is null or missing
+REC_04704,missing_field,Field 'quality_score' is null or missing
+REC_04704,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_01257,missing_field,Field 'text' is null or missing
+REC_01257,empty_text,text field is empty or whitespace only
+REC_03285,missing_field,Field 'text' is null or missing
+REC_03285,empty_text,text field is empty or whitespace only
+REC_02106,invalid_quality_score,"quality_score=0.0 not in {1,2,3,4,5}"
+REC_00824,missing_field,Field 'category' is null or missing
+REC_01997,missing_field,Field 'quality_score' is null or missing
+REC_01997,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_04135,empty_text,text field is empty or whitespace only
+REC_01828,empty_text,text field is empty or whitespace only
+REC_01541,missing_field,Field 'source' is null or missing
+REC_02994,missing_field,Field 'text' is null or missing
+REC_02994,empty_text,text field is empty or whitespace only
+REC_01192,missing_field,Field 'text' is null or missing
+REC_01192,empty_text,text field is empty or whitespace only
+REC_03141,missing_field,Field 'text' is null or missing
+REC_03141,empty_text,text field is empty or whitespace only
+REC_05070,missing_field,Field 'text' is null or missing
+REC_05070,empty_text,text field is empty or whitespace only
+REC_02144,missing_field,Field 'language' is null or missing
+REC_02144,invalid_language_code,language='nan' not in accepted set
+REC_01572,empty_text,text field is empty or whitespace only
+REC_02968,missing_field,Field 'text' is null or missing
+REC_02968,empty_text,text field is empty or whitespace only
+REC_00413,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_02897,invalid_quality_score,"quality_score=-1.0 not in {1,2,3,4,5}"
+REC_00754,missing_field,Field 'source' is null or missing
+REC_00896,missing_field,Field 'category' is null or missing
+REC_04593,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_02490,missing_field,Field 'category' is null or missing
+REC_02490,invalid_quality_score,"quality_score=6.0 not in {1,2,3,4,5}"
+REC_04647,missing_field,Field 'source' is null or missing
+REC_02745,missing_field,Field 'quality_score' is null or missing
+REC_02745,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_03676,missing_field,Field 'text' is null or missing
+REC_03676,empty_text,text field is empty or whitespace only
+REC_04365,missing_field,Field 'text' is null or missing
+REC_04365,empty_text,text field is empty or whitespace only
+REC_04870,missing_field,Field 'quality_score' is null or missing
+REC_04870,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00854,invalid_quality_score,"quality_score=0.0 not in {1,2,3,4,5}"
+REC_02702,empty_text,text field is empty or whitespace only
+REC_02456,missing_field,Field 'category' is null or missing
+REC_00538,missing_field,Field 'source' is null or missing
+REC_01140,missing_field,Field 'text' is null or missing
+REC_01140,empty_text,text field is empty or whitespace only
+REC_01061,invalid_quality_score,"quality_score=-1.0 not in {1,2,3,4,5}"
+REC_02566,missing_field,Field 'source' is null or missing
+REC_04643,missing_field,Field 'text' is null or missing
+REC_04643,empty_text,text field is empty or whitespace only
+REC_00226,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_04683,missing_field,Field 'category' is null or missing
+REC_04724,empty_text,text field is empty or whitespace only
+REC_01960,missing_field,Field 'text' is null or missing
+REC_01960,empty_text,text field is empty or whitespace only
+REC_00489,missing_field,Field 'category' is null or missing
+REC_00660,invalid_quality_score,"quality_score=6.0 not in {1,2,3,4,5}"
+REC_04497,empty_text,text field is empty or whitespace only
+REC_03511,missing_field,Field 'category' is null or missing
+REC_03511,empty_text,text field is empty or whitespace only
+REC_03697,missing_field,Field 'quality_score' is null or missing
+REC_03697,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_00109,missing_field,Field 'text' is null or missing
+REC_00109,empty_text,text field is empty or whitespace only
+REC_02676,missing_field,Field 'category' is null or missing
+REC_04892,missing_field,Field 'text' is null or missing
+REC_04892,empty_text,text field is empty or whitespace only
+REC_02694,empty_text,text field is empty or whitespace only
+REC_00564,invalid_language_code,language='unknown123' not in accepted set
+REC_01485,missing_field,Field 'source' is null or missing
+REC_02063,missing_field,Field 'text' is null or missing
+REC_02063,empty_text,text field is empty or whitespace only
+REC_04888,missing_field,Field 'category' is null or missing
+REC_03343,missing_field,Field 'quality_score' is null or missing
+REC_03343,invalid_quality_score,"quality_score=nan not in {1,2,3,4,5}"
+REC_04015,missing_field,Field 'language' is null or missing
+REC_04015,invalid_language_code,language='nan' not in accepted set
+REC_02889,missing_field,Field 'category' is null or missing
+REC_03557,missing_field,Field 'language' is null or missing
+REC_03557,invalid_language_code,language='nan' not in accepted set
+REC_03203,invalid_language_code,language='eng' not in accepted set
+REC_00190,missing_field,Field 'language' is null or missing
+REC_00190,invalid_quality_score,"quality_score=99.0 not in {1,2,3,4,5}"
+REC_00190,invalid_language_code,language='nan' not in accepted set
+REC_00976,missing_field,Field 'category' is null or missing
+REC_00475,empty_text,text field is empty or whitespace only

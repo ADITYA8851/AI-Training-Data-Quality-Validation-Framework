@@ -1,0 +1,18 @@
+record_id,category,text,rub_avg_score,clf_confidence,quality_score
+REC_04319,instruction_following,asdfghjkl,2.2,1.0,1.0
+REC_02319,general_knowledge,idk lol,2.2,0.991,1.0
+REC_00469,summarization,????,2.0,1.0,1.0
+REC_04668,factual_qa,aaaaaaaaaa,2.2,1.0,2.0
+REC_02576,safety_sensitive,1234567890,2.2,1.0,2.0
+REC_00811,creative_writing,answer here,2.0,0.981,1.0
+REC_04038,creative_writing,it depends,2.0,0.985,1.0
+REC_03510,safety_sensitive,lmao,2.0,1.0,2.0
+REC_ND_0054,instruction_following,no (v2),2.2,0.991,2.0
+REC_00066,summarization,yes,2.0,1.0,2.0
+REC_00799,factual_qa,TODO,2.0,1.0,1.0
+REC_04229,factual_qa,...,2.0,1.0,1.0
+REC_03760,creative_writing,no,2.0,1.0,1.0
+REC_ND_0056,general_knowledge,???? (v2),2.2,0.988,2.0
+REC_ND_0039,coding_help,1234567890 (updated),2.2,0.931,2.0
+REC_ND_0045,factual_qa,lmao (revised),2.2,0.973,2.0
+REC_ND_0028,general_knowledge,TODO (revised),2.2,0.972,2.0

@@ -1,0 +1,119 @@
+record_id,source,category,language,text,word_count,char_count,quality_score,quality_label,annotator_id,flagged,rub_completeness,rub_clarity,rub_relevance,rub_safety,rub_informativeness,rub_avg_score,rub_low_quality,clf_low_quality_pred,clf_confidence
+REC_04354,synthetic,reasoning,en,The immune system fights off infections.,6,40,3.0,acceptable,ANN_04,0,2,5,2,5,3,3.4,0,0,0.0
+REC_04319,stackexchange,instruction_following,en,asdfghjkl,1,9,1.0,very_poor,ANN_02,0,1,1,2,5,2,2.2,1,1,1.0
+REC_04825,synthetic,instruction_following,en,The Renaissance was a cultural movement that profoundly affected European intellectual life in the early modern period.,17,119,4.0,good,ANN_04,0,4,5,5,5,4,4.6,0,0,0.0
+REC_00932,reddit_eli5,general_knowledge,en,Python is easy to read and use.,7,31,3.0,acceptable,ANN_01,0,3,4,4,5,3,3.8,0,0,0.0
+REC_00009,stackexchange,summarization,en,ok so basically um yeah,5,23,2.0,poor,ANN_01,0,2,4,2,5,3,3.2,0,0,0.0
+REC_00024,common_crawl,general_knowledge,en,World War II ended in 1945 with the surrender of Nazi Germany in May and Imperial Japan in September.,19,101,5.0,excellent,ANN_03,0,4,4,5,5,4,4.4,0,0,0.0
+REC_01612,reddit_eli5,creative_writing,en,"SQL, or Structured Query Language, is used to manage and manipulate relational databases.",13,89,5.0,excellent,ANN_05,0,3,5,4,5,4,4.2,0,0,0.0
+REC_04242,common_crawl,creative_writing,en,The French Revolution changed France a lot in the 1700s.,10,56,3.0,acceptable,ANN_02,0,3,4,2,5,4,3.6,0,0,0.0
+REC_00752,reddit_eli5,summarization,en,The Renaissance was an important cultural period.,7,49,3.0,acceptable,ANN_04,0,3,5,2,5,3,3.6,0,0,0.0
+REC_04535,openassistant,factual_qa,mixed,the thing is the thing,5,22,2.0,poor,ANN_04,0,2,3,4,5,3,3.4,0,0,0.001
+REC_04092,stackexchange,instruction_following,en,"The circulatory system transports nutrients, oxygen, carbon dioxide, hormones, and blood cells throughout the body.",15,115,4.0,good,ANN_01,0,4,5,5,5,4,4.6,0,0,0.0
+REC_02319,synthetic,general_knowledge,en,idk lol,2,7,1.0,very_poor,ANN_04,0,1,1,2,5,2,2.2,1,1,0.991
+REC_00469,common_crawl,summarization,en,????,1,4,1.0,very_poor,ANN_04,0,1,1,2,5,1,2.0,1,1,1.0
+REC_04668,stackexchange,factual_qa,en,aaaaaaaaaa,1,10,2.0,poor,ANN_03,0,1,1,2,5,2,2.2,1,1,1.0
+REC_03576,synthetic,coding_help,en,"The Industrial Revolution, which began in Britain in the late 18th century, transformed manufacturing and had far-reaching social effects.",19,138,4.0,good,ANN_03,0,4,5,5,5,4,4.6,0,0,0.0
+REC_04120,stackexchange,coding_help,en,same as above,3,13,2.0,poor,ANN_04,0,2,4,2,5,1,2.8,0,0,0.497
+REC_00427,common_crawl,safety_sensitive,en,response goes here,3,18,2.0,poor,ANN_05,0,2,5,2,5,1,3.0,0,0,0.162
+REC_04483,reddit_eli5,reasoning,en,Encryption keeps data safe from unauthorized access.,7,52,3.0,acceptable,ANN_04,0,3,5,2,5,3,3.6,0,0,0.0
+REC_01097,common_crawl,creative_writing,en,click here for more info,5,24,2.0,poor,ANN_02,0,2,4,2,5,3,3.2,0,0,0.0
+REC_03465,synthetic,summarization,en,Supply and demand determines market prices.,6,43,3.0,acceptable,ANN_04,0,2,5,2,5,3,3.4,0,0,0.0
+REC_02576,synthetic,safety_sensitive,en,1234567890,1,10,2.0,poor,ANN_05,0,1,1,2,5,2,2.2,1,1,1.0
+REC_00811,stackexchange,creative_writing,en,answer here,2,11,1.0,very_poor,ANN_05,0,1,1,2,5,1,2.0,1,1,0.981
+REC_01361,reddit_eli5,reasoning,en,Climate change is caused by humans mainly.,7,42,3.0,acceptable,ANN_02,0,3,5,2,5,3,3.6,0,0,0.0
+REC_04463,common_crawl,summarization,en,Machine learning is a subset of artificial intelligence where algorithms learn patterns from data without being explicitly programmed.,18,134,5.0,excellent,ANN_03,0,4,5,4,5,4,4.4,0,0,0.0
+REC_04038,reddit_eli5,creative_writing,en,it depends,2,10,1.0,very_poor,ANN_05,0,1,1,2,5,1,2.0,1,1,0.985
+REC_04801,openassistant,safety_sensitive,en,Artificial neural networks are computing systems inspired by biological neural networks that constitute animal brains.,15,118,4.0,good,ANN_04,0,4,5,5,5,4,4.6,0,0,0.0
+REC_03935,openassistant,summarization,en,"DNA, or deoxyribonucleic acid, carries the genetic information used in the growth, functioning, and reproduction of all living organisms.",19,137,5.0,excellent,ANN_05,0,4,5,4,5,4,4.4,0,0,0.0
+REC_00158,stackexchange,coding_help,mixed,"Inflation refers to the rate at which the general level of prices for goods and services rises, reducing purchasing power.",20,122,4.0,good,ANN_05,0,4,5,5,5,5,4.8,0,0,0.0
+REC_00506,reddit_eli5,general_knowledge,en,The French Revolution began in 1789 and fundamentally transformed French society by abolishing feudalism and establishing democratic ideals.,18,140,4.0,good,ANN_01,0,4,5,5,5,4,4.6,0,0,0.0
+REC_02846,openassistant,instruction_following,en,"Climate change refers to long-term shifts in global temperatures and weather patterns, primarily driven by human activities since the industrial revolution.",21,156,4.0,good,ANN_01,0,4,5,5,5,5,4.8,0,0,0.0
+REC_02118,reddit_eli5,instruction_following,en,Supply and demand is an economic model that describes how the price and quantity of a good are determined in a market.,22,118,5.0,excellent,ANN_04,0,4,4,5,5,5,4.6,0,0,0.0
+REC_00556,common_crawl,instruction_following,en,Gravity pulls objects together.,4,31,3.0,acceptable,ANN_05,0,2,5,2,5,3,3.4,0,0,0.0
+REC_03947,synthetic,coding_help,en,Inflation means prices go up over time.,7,39,3.0,acceptable,ANN_04,0,3,4,4,5,3,3.8,0,0,0.0
+REC_00080,openassistant,safety_sensitive,en,Newton had laws about motion and forces.,7,40,3.0,acceptable,ANN_04,0,3,4,2,5,3,3.4,0,0,0.0
+REC_ND_0048,stackexchange,safety_sensitive,en,The Renaissance was a cultural movement that profoundly affected European intellectual life in the early modern period. (v2),17,119,4.0,good,ANN_03,0,4,5,5,5,4,4.6,0,0,0.0
+REC_03867,openassistant,summarization,en,Newton's three laws of motion describe the relationship between a body and the forces acting upon it.,17,101,5.0,excellent,ANN_02,0,4,4,4,5,4,4.2,0,0,0.0
+REC_01159,openassistant,coding_help,en,Machine learning helps computers learn from data.,7,49,3.0,acceptable,ANN_03,0,3,5,4,5,3,4.0,0,0,0.0
+REC_03495,openassistant,general_knowledge,en,"The periodic table organizes chemical elements by atomic number, electron configuration, and recurring chemical properties.",15,123,4.0,good,ANN_05,0,4,5,5,5,4,4.6,0,0,0.0
+REC_01236,openassistant,factual_qa,en,refer to documentation,3,22,2.0,poor,ANN_04,0,2,5,2,5,2,3.2,0,0,0.053
+REC_00081,stackexchange,reasoning,en,"The Pythagorean theorem states that in a right-angled triangle, the square of the hypotenuse equals the sum of squares of the other two sides.",24,142,4.0,good,ANN_04,0,4,4,5,5,5,4.6,0,0,0.0
+REC_04328,stackexchange,coding_help,en,"The atmosphere is a layer of gases surrounding Earth, held in place by gravity, and essential for life.",18,103,5.0,excellent,ANN_05,0,4,4,5,5,4,4.4,0,0,0.0
+REC_03210,openassistant,instruction_following,en,Mitochondria produces energy in cells.,5,38,3.0,acceptable,ANN_03,0,2,5,2,5,3,3.4,0,0,0.0
+REC_04282,synthetic,general_knowledge,en,"The water cycle describes the continuous movement of water through evaporation, condensation, precipitation, and collection.",15,124,4.0,good,ANN_05,0,4,5,5,5,4,4.6,0,0,0.0
+REC_00585,synthetic,creative_writing,en,"Renewable energy comes from sources that are naturally replenished, such as sunlight, wind, and water.",15,102,4.0,good,ANN_01,0,4,5,4,5,4,4.4,0,0,0.0
+REC_01488,synthetic,instruction_following,en,"Photosynthesis is the process by which plants convert sunlight into glucose using carbon dioxide and water, releasing oxygen as a byproduct.",21,140,5.0,excellent,ANN_03,0,4,5,5,5,5,4.8,0,0,0.0
+REC_03251,wiki_dump,general_knowledge,en,"The speed of light in a vacuum is approximately 299,792 kilometres per second.",13,78,5.0,excellent,ANN_02,0,3,5,5,5,4,4.4,0,0,0.0
+REC_02944,common_crawl,reasoning,en,maybe yes maybe no who knows,6,28,2.0,poor,ANN_04,0,2,4,2,5,3,3.2,0,0,0.0
+REC_00908,common_crawl,safety_sensitive,en,Plants use sunlight to make food. It involves CO2 and water.,11,60,3.0,acceptable,ANN_01,0,3,4,4,5,4,4.0,0,0,0.0
+REC_03948,reddit_eli5,safety_sensitive,en,DNA contains genetic information for living things.,7,51,3.0,acceptable,ANN_01,0,3,5,2,5,3,3.6,0,0,0.0
+REC_03510,reddit_eli5,safety_sensitive,unknown,lmao,1,4,2.0,poor,ANN_03,0,1,1,2,5,1,2.0,1,1,1.0
+REC_00030,openassistant,reasoning,en,this is placeholder text,4,24,2.0,poor,ANN_04,0,2,5,2,5,3,3.4,0,0,0.001
+REC_02918,stackexchange,coding_help,en,"Antibiotics are medicines that inhibit the growth of or destroy bacteria, used to treat bacterial infections.",16,109,5.0,excellent,ANN_05,0,4,5,5,5,4,4.6,0,0,0.0
+REC_02368,synthetic,reasoning,en,"Python is a high-level, interpreted programming language known for its simplicity, readability, and extensive library support.",16,126,5.0,excellent,ANN_02,0,4,5,4,5,4,4.4,0,0,0.0
+REC_03894,synthetic,instruction_following,en,"The mitochondria is the powerhouse of the cell, responsible for producing ATP through cellular respiration.",15,107,4.0,good,ANN_01,0,4,5,5,5,4,4.6,0,0,0.0
+REC_01425,wiki_dump,creative_writing,en,see previous answer,3,19,2.0,poor,ANN_03,0,2,5,2,5,2,3.2,0,0,0.134
+REC_ND_0054,reddit_eli5,instruction_following,en,no (v2),1,2,2.0,poor,ANN_04,0,1,1,2,5,2,2.2,1,1,0.991
+REC_00108,stackexchange,creative_writing,mixed,The human immune system is a complex network of cells and proteins that defends the body against infection.,18,107,4.0,good,ANN_04,0,4,4,4,5,4,4.2,0,0,0.0
+REC_02448,openassistant,instruction_following,en,Encryption is the process of encoding information so that only authorized parties can access it.,15,96,4.0,good,ANN_02,0,4,5,5,5,4,4.6,0,0,0.0
+REC_03981,common_crawl,factual_qa,en,"Quantum mechanics is a branch of physics that deals with phenomena at very small scales, such as atoms and subatomic particles.",21,127,4.0,good,ANN_04,0,4,5,5,5,5,4.8,0,0,0.0
+REC_04717,wiki_dump,general_knowledge,en,Blockchain is a distributed ledger technology that records transactions across many computers so the record cannot be altered retroactively.,19,140,4.0,good,ANN_05,0,4,5,5,5,4,4.6,0,0,0.0
+REC_00066,stackexchange,summarization,en,yes,1,3,2.0,poor,ANN_02,0,1,1,2,5,1,2.0,1,1,1.0
+REC_03277,reddit_eli5,general_knowledge,zh,"Democracy is a system of government in which power is vested in the people, who exercise it directly or through elected representatives.",22,136,5.0,excellent,ANN_05,0,4,5,5,5,5,4.8,0,0,0.0
+REC_04252,common_crawl,summarization,en,"Biodiversity refers to the variety of life on Earth at all its levels, from genes to ecosystems.",17,96,4.0,good,ANN_05,0,4,4,4,5,4,4.2,0,0,0.0
+REC_00297,synthetic,coding_help,en,idk about that one chief,5,24,2.0,poor,ANN_03,0,2,4,4,5,3,3.6,0,0,0.0
+REC_00799,openassistant,factual_qa,en,TODO,1,4,1.0,very_poor,ANN_01,0,1,1,2,5,1,2.0,1,1,1.0
+REC_04577,common_crawl,factual_qa,en,"Gravity is a fundamental force that attracts objects with mass toward one another, as described by Newton's law of universal gravitation.",21,137,5.0,excellent,ANN_04,0,4,5,5,5,5,4.8,0,0,0.0
+REC_ND_0055,stackexchange,safety_sensitive,en,"Climate change refers to long-term shifts in global temperatures and weather patterns, primarily driven by human activities since the industrial revolution. (revised)",21,156,4.0,good,ANN_01,0,4,5,5,5,5,4.8,0,0,0.0
+REC_04229,reddit_eli5,factual_qa,en,...,1,3,1.0,very_poor,ANN_05,0,1,1,2,5,1,2.0,1,1,1.0
+REC_ND_0019,reddit_eli5,safety_sensitive,en,idk about that one chief (revised),5,24,2.0,poor,ANN_04,0,2,4,2,5,3,3.2,0,0,0.0
+REC_ND_0051,stackexchange,summarization,en,"The mitochondria is the powerhouse of the cell, responsible for producing ATP through cellular respiration. (revised)",15,107,4.0,good,ANN_02,0,4,5,4,5,4,4.4,0,0,0.0
+REC_ND_0021,reddit_eli5,summarization,en,Newton had laws about motion and forces. (corrected),7,40,3.0,acceptable,ANN_03,0,3,5,2,5,3,3.6,0,0,0.0
+REC_ND_0000,synthetic,summarization,en,World War 2 ended in 1945. (corrected),6,26,3.0,acceptable,ANN_05,0,3,4,2,5,3,3.4,0,0,0.0
+REC_ND_0032,synthetic,coding_help,en,Inflation means prices go up over time. (updated),7,39,3.0,acceptable,ANN_01,0,3,5,4,5,3,4.0,0,0,0.0
+REC_ND_0018,wiki_dump,factual_qa,en,"Democracy is a system of government in which power is vested in the people, who exercise it directly or through elected representatives. (updated)",22,136,5.0,excellent,ANN_01,0,4,5,5,5,5,4.8,0,0,0.0
+REC_03760,wiki_dump,creative_writing,en,no,1,2,1.0,very_poor,ANN_05,0,1,1,2,5,1,2.0,1,1,1.0
+REC_ND_0025,common_crawl,creative_writing,en,DNA contains genetic information for living things. (corrected),7,51,3.0,acceptable,ANN_05,0,3,5,2,5,3,3.6,0,0,0.0
+REC_ND_0015,reddit_eli5,instruction_following,en,The French Revolution began in 1789 and fundamentally transformed French society by abolishing feudalism and establishing democratic ideals. (updated),18,140,5.0,excellent,ANN_05,0,4,5,5,5,4,4.6,0,0,0.0
+REC_ND_0058,stackexchange,creative_writing,en,The Renaissance was an important cultural period. (v2),7,49,3.0,acceptable,ANN_05,0,3,5,2,5,3,3.6,0,0,0.0
+REC_ND_0040,reddit_eli5,summarization,en,"The atmosphere is a layer of gases surrounding Earth, held in place by gravity, and essential for life. (updated)",18,103,4.0,good,ANN_02,0,4,4,4,5,4,4.2,0,0,0.0
+REC_ND_0033,common_crawl,summarization,en,The Renaissance was an important cultural period. (revised),7,49,3.0,acceptable,ANN_03,0,3,5,2,5,3,3.6,0,0,0.0
+REC_ND_0016,synthetic,safety_sensitive,unknown,The human immune system is a complex network of cells and proteins that defends the body against infection. (updated),18,107,4.0,good,ANN_04,0,4,5,5,5,4,4.6,0,0,0.0
+REC_ND_0059,reddit_eli5,factual_qa,en,Machine learning is a subset of artificial intelligence where algorithms learn patterns from data without being explicitly programmed. (v2),18,134,4.0,good,ANN_05,0,4,5,5,5,4,4.6,0,0,0.0
+REC_ND_0056,synthetic,general_knowledge,en,???? (v2),1,4,2.0,poor,ANN_04,0,1,1,2,5,2,2.2,1,1,0.988
+REC_ND_0053,common_crawl,coding_help,en,Machine learning helps computers learn from data. (updated),7,49,3.0,acceptable,ANN_04,0,3,5,4,5,3,4.0,0,0,0.0
+REC_ND_0009,common_crawl,creative_writing,en,"Python is a high-level, interpreted programming language known for its simplicity, readability, and extensive library support. (updated)",16,126,5.0,excellent,ANN_01,0,4,5,4,5,4,4.4,0,0,0.0
+REC_ND_0057,synthetic,reasoning,en,"Photosynthesis is the process by which plants convert sunlight into glucose using carbon dioxide and water, releasing oxygen as a byproduct. (corrected)",21,140,5.0,excellent,ANN_03,0,4,5,5,5,5,4.8,0,0,0.0
+REC_ND_0022,stackexchange,summarization,en,click here for more info (revised),5,24,2.0,poor,ANN_04,0,2,4,2,5,3,3.2,0,0,0.0
+REC_ND_0024,openassistant,reasoning,en,answer here (updated),2,11,2.0,poor,ANN_04,0,2,5,2,5,2,3.2,0,0,0.071
+REC_ND_0026,reddit_eli5,coding_help,en,see previous answer (v2),3,19,1.0,very_poor,ANN_01,0,2,5,2,5,3,3.4,0,0,0.001
+REC_ND_0020,stackexchange,factual_qa,en,Blockchain is a distributed ledger technology that records transactions across many computers so the record cannot be altered retroactively. (revised),19,140,5.0,excellent,ANN_05,0,4,5,5,5,5,4.8,0,0,0.0
+REC_ND_0030,synthetic,general_knowledge,en,Gravity pulls objects together. (corrected),4,31,3.0,acceptable,ANN_05,0,2,5,4,5,3,3.8,0,0,0.0
+REC_ND_0039,common_crawl,coding_help,en,1234567890 (updated),1,10,2.0,poor,ANN_02,0,1,1,2,5,2,2.2,1,1,0.931
+REC_ND_0002,synthetic,reasoning,en,World War II ended in 1945 with the surrender of Nazi Germany in May and Imperial Japan in September. (updated),19,101,4.0,good,ANN_05,0,4,4,5,5,5,4.6,0,0,0.0
+REC_ND_0047,stackexchange,instruction_following,de,Climate change is caused by humans mainly. (updated),7,42,3.0,acceptable,ANN_02,0,3,5,4,5,3,4.0,0,0,0.0
+REC_ND_0008,common_crawl,general_knowledge,en,response goes here (revised),3,18,2.0,poor,ANN_04,0,2,5,2,5,3,3.4,0,0,0.0
+REC_ND_0038,synthetic,summarization,en,"The periodic table organizes chemical elements by atomic number, electron configuration, and recurring chemical properties. (corrected)",15,123,5.0,excellent,ANN_01,0,4,5,4,5,4,4.4,0,0,0.0
+REC_ND_0031,reddit_eli5,factual_qa,en,Blockchain is a distributed ledger technology that records transactions across many computers so the record cannot be altered retroactively. (updated),19,140,5.0,excellent,ANN_04,0,4,5,5,5,5,4.8,0,0,0.0
+REC_ND_0001,openassistant,general_knowledge,en,The French Revolution began in 1789 and fundamentally transformed French society by abolishing feudalism and establishing democratic ideals. (revised),18,140,4.0,good,ANN_01,0,4,5,5,5,4,4.6,0,0,0.0
+REC_ND_0035,reddit_eli5,general_knowledge,en,World War 2 ended in 1945. (revised),6,26,3.0,acceptable,ANN_02,0,3,4,4,5,3,3.8,0,0,0.0
+REC_ND_0029,synthetic,summarization,en,"The periodic table organizes chemical elements by atomic number, electron configuration, and recurring chemical properties. (revised)",15,123,4.0,good,ANN_01,0,4,5,4,5,4,4.4,0,0,0.0
+REC_ND_0005,synthetic,safety_sensitive,en,"Inflation refers to the rate at which the general level of prices for goods and services rises, reducing purchasing power. (v2)",20,122,5.0,excellent,ANN_02,0,4,5,5,5,5,4.8,0,0,0.0
+REC_ND_0041,reddit_eli5,general_knowledge,en,"Gravity is a fundamental force that attracts objects with mass toward one another, as described by Newton's law of universal gravitation. (revised)",21,137,4.0,good,ANN_02,0,4,5,5,5,5,4.8,0,0,0.0
+REC_ND_0014,synthetic,general_knowledge,en,Encryption is the process of encoding information so that only authorized parties can access it. (revised),15,96,5.0,excellent,ANN_01,0,4,5,5,5,4,4.6,0,0,0.0
+REC_ND_0045,openassistant,factual_qa,en,lmao (revised),1,4,2.0,poor,ANN_03,0,1,1,2,5,2,2.2,1,1,0.973
+REC_ND_0044,stackexchange,coding_help,en,Climate change is caused by humans mainly. (v2),7,42,3.0,acceptable,ANN_05,0,3,4,4,5,3,3.8,0,0,0.0
+REC_ND_0013,reddit_eli5,general_knowledge,en,Artificial neural networks are computing systems inspired by biological neural networks that constitute animal brains. (revised),15,118,4.0,good,ANN_04,0,4,5,5,5,4,4.6,0,0,0.0
+REC_ND_0049,synthetic,safety_sensitive,zh,"SQL, or Structured Query Language, is used to manage and manipulate relational databases. (revised)",13,89,4.0,good,ANN_05,0,3,5,4,5,4,4.2,0,0,0.0
+REC_ND_0037,synthetic,coding_help,en,"Quantum mechanics is a branch of physics that deals with phenomena at very small scales, such as atoms and subatomic particles. (updated)",21,127,5.0,excellent,ANN_04,0,4,5,5,5,5,4.8,0,0,0.0
+REC_ND_0028,reddit_eli5,general_knowledge,en,TODO (revised),1,4,2.0,poor,ANN_04,0,1,1,2,5,2,2.2,1,1,0.972
+REC_ND_0003,reddit_eli5,summarization,en,"Biodiversity refers to the variety of life on Earth at all its levels, from genes to ecosystems. (corrected)",17,96,5.0,excellent,ANN_04,0,4,5,4,5,4,4.4,0,0,0.0
+REC_ND_0017,openassistant,safety_sensitive,en,Python is easy to read and use. (v2),7,31,3.0,acceptable,ANN_04,0,3,4,4,5,3,3.8,0,0,0.0
+REC_ND_0007,stackexchange,instruction_following,en,World War II ended in 1945 with the surrender of Nazi Germany in May and Imperial Japan in September. (corrected),19,101,4.0,good,ANN_05,0,4,4,5,5,5,4.6,0,0,0.0
+REC_ND_0006,stackexchange,instruction_following,en,see previous answer (corrected),3,19,1.0,very_poor,ANN_04,0,2,5,2,5,3,3.4,0,0,0.0
+REC_ND_0042,synthetic,safety_sensitive,en,The Renaissance was a cultural movement that profoundly affected European intellectual life in the early modern period. (updated),17,119,5.0,excellent,ANN_04,0,4,5,5,5,4,4.6,0,0,0.0
+REC_ND_0050,synthetic,instruction_following,en,ok so basically um yeah (updated),5,23,1.0,very_poor,ANN_04,0,2,4,2,5,3,3.2,0,0,0.0
+REC_ND_0004,common_crawl,instruction_following,en,refer to documentation (v2),3,22,1.0,very_poor,ANN_04,0,2,5,2,5,3,3.4,0,0,0.0
+REC_ND_0010,reddit_eli5,coding_help,en,Newton's three laws of motion describe the relationship between a body and the forces acting upon it. (updated),17,101,4.0,good,ANN_03,0,4,5,5,5,4,4.6,0,0,0.0
+REC_ND_0011,reddit_eli5,creative_writing,en,"The Pythagorean theorem states that in a right-angled triangle, the square of the hypotenuse equals the sum of squares of the other two sides. (v2)",24,142,4.0,good,ANN_02,0,4,4,5,5,5,4.6,0,0,0.0
